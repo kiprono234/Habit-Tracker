@@ -1,0 +1,32 @@
+.streak-section {
+    margin-top: 2.5rem;
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+    }
+    .streak-boxes {
+      display: flex;
+      gap: 0.6rem;
+      background: #fff;
+      border: 2px solid #ededed;
+      border-radius: 12px;
+      padding: 0.7rem 1.1rem;
+      margin-top: 0.7rem;
+    }
+    .streak-box {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      border: 2px solid #c7d3e3;
+      background: #f6f9fc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s, border 0.2s;
+      &.filled {
+        background: #3787f4;
+        border: 2px solid #3787f4;
+      }
+    }
+  }

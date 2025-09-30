@@ -1,0 +1,27 @@
+.calendar-view {
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .calendar-legend {
+      margin-top: 1rem;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      .calendar-completed-box {
+        width: 18px;
+        height: 18px;
+        background: #3787f4;
+        display: inline-block;
+        border-radius: 4px;
+        margin-right: 0.5rem;
+      }
+    }
+  }
+  .react-calendar__tile.calendar-completed {
+    background: #3787f4 !important;
+    color: #fff !important;
+    border-radius: 8px;
+  }

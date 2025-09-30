@@ -1,0 +1,89 @@
+.habit-tracker-header {
+    width: 100%;
+    background: #fff;
+    padding: 2.5rem 0;
+    text-align: center;
+  
+    .title {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 2.5rem;
+      letter-spacing: 1px;
+    }
+  
+    .header-content {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 7rem;
+      margin-top: 1rem;
+    }
+  
+    .add-habit-section {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+      }
+      .habit-input {
+        width: 340px;
+        padding: 1rem;
+        font-size: 1.2rem;
+        border: 2px solid #eee;
+        border-radius: 8px;
+        margin-bottom: 1.2rem;
+        outline: none;
+      }
+      .add-btn {
+        background: #3787f4;
+        color: #fff;
+        border: none;
+        font-size: 1.3rem;
+        font-weight: 500;
+        border-radius: 10px;
+        padding: 0.7rem 2.5rem;
+        cursor: pointer;
+        transition: background 0.2s;
+        margin-left: 170px;
+        &:hover:enabled {
+          background: #236ed0;
+        }
+        &:disabled {
+          opacity: 0.7;
+          cursor: not-allowed;
+        }
+      }
+    }
+  
+    .progress-section {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+      }
+      .progress-bars {
+        display: flex;
+        align-items: flex-end;
+        gap: 0.7rem;
+        margin-top: 2rem;
+        .bar {
+          width: 28px;
+          border-radius: 6px 6px 0 0;
+          background: #7cb6fd;
+          transition: background 0.2s;
+          &.bar-1 { height: 38px; background: #bbd9fa; }
+          &.bar-2 { height: 58px; background: #a5ccfa; }
+          &.bar-3 { height: 78px; background: #8dbefd; }
+          &.bar-4 { height: 108px; background: #78b0fa; }
+          &.bar-5 { height: 128px; background: #5d9cf6; }
+          &.bar-6 { height: 155px; background: #3787f4; }
+        }
+      }
+    }
+  }

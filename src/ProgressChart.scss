@@ -1,0 +1,37 @@
+.progress-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+    }
+  
+    .progress-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 0.7rem;
+      margin-top: 2rem;
+  
+      .bar {
+        width: 28px;
+        border-radius: 6px 6px 0 0;
+        background: #bbd9fa;
+        transition: background 0.2s;
+        &.bar-1 { height: 38px; }
+        &.bar-2 { height: 58px; }
+        &.bar-3 { height: 78px; }
+        &.bar-4 { height: 108px; }
+        &.bar-5 { height: 128px; }
+        &.bar-6 { height: 155px; }
+        &.filled.bar-1 { background: #bbd9fa; }
+        &.filled.bar-2 { background: #a5ccfa; }
+        &.filled.bar-3 { background: #8dbefd; }
+        &.filled.bar-4 { background: #78b0fa; }
+        &.filled.bar-5 { background: #5d9cf6; }
+        &.filled.bar-6 { background: #3787f4; }
+      }
+    }
+  }

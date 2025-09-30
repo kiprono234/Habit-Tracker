@@ -1,0 +1,102 @@
+.habit-manager {
+    .add-habit-form {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      .habit-input {
+        width: 240px;
+        padding: 0.6rem 1rem;
+        border: 2px solid #eee;
+        border-radius: 8px;
+        font-size: 1.1rem;
+      }
+      .add-btn {
+        background: #3787f4;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 1rem;
+        font-weight: 500;
+        padding: 0.6rem 1.5rem;
+        cursor: pointer;
+        transition: background 0.2s;
+        &:hover:enabled {
+          background: #236ed0;
+        }
+        &:disabled {
+          opacity: 0.7;
+          cursor: not-allowed;
+        }
+      }
+    }
+    .habits-list {
+      list-style: none;
+      padding: 0;
+      .habit-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #fff;
+        border: 2px solid #ededed;
+        border-radius: 10px;
+        padding: 0.7rem 1.2rem;
+        font-size: 1.1rem;
+        margin-bottom: 0.7rem;
+        label {
+          display: flex;
+          align-items: center;
+          cursor: pointer;
+        }
+        .custom-checkbox {
+          width: 28px;
+          height: 28px;
+          border-radius: 7px;
+          border: 2px solid #c7d3e3;
+          background: #f6f9fc;
+          margin-right: 1.2rem;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: border 0.2s, background 0.2s;
+          box-sizing: border-box;
+          position: relative;
+          &::after {
+            content: '';
+            display: block;
+            width: 16px;
+            height: 16px;
+            border-radius: 4px;
+            background: #3787f4;
+            opacity: 0;
+            transition: opacity 0.2s;
+          }
+        }
+        input[type="checkbox"] {
+          opacity: 0;
+          width: 0;
+          height: 0;
+          position: absolute;
+        }
+        input[type="checkbox"]:checked + .custom-checkbox::after {
+          opacity: 1;
+        }
+        .habit-name {
+          font-weight: 500;
+          color: #222;
+        }
+        .delete-btn {
+          background: #f35555;
+          color: #fff;
+          border: none;
+          border-radius: 7px;
+          padding: 0.4rem 1.1rem;
+          font-size: 0.95rem;
+          cursor: pointer;
+          transition: background 0.2s;
+          &:hover {
+            background: #c93333;
+          }
+        }
+      }
+    }
+  }

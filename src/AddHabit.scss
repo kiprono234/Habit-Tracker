@@ -1,0 +1,43 @@
+.add-habit-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+    }
+    .habit-input {
+      width: 340px;
+      padding: 1rem;
+      font-size: 1.2rem;
+      border: 2px solid #eee;
+      border-radius: 8px;
+      margin-bottom: 1.2rem;
+      outline: none;
+      background: #fafafa;
+      transition: border 0.2s;
+      &:focus {
+        border: 2px solid #3787f4;
+      }
+    }
+    .add-btn {
+      background: #3787f4;
+      color: #fff;
+      border: none;
+      font-size: 1.3rem;
+      font-weight: 500;
+      border-radius: 10px;
+      padding: 0.7rem 2.5rem;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-left: 170px;
+      &:hover:enabled {
+        background: #236ed0;
+      }
+      &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+      }
+    }
+  }

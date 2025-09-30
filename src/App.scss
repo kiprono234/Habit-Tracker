@@ -1,0 +1,30 @@
+.habit-tracker-app {
+  min-height: 100vh;
+  background: crea;
+  padding: 2.5rem 0;
+  .title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+  .tracker-grid {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 7rem;
+    margin-top: 1rem;
+  }
+  .pick-date-message {
+    color: #3787f4;
+    margin: 1.5rem 0;
+    font-size: 1.2rem;
+    text-align: center;
+  }
+}
+.react-calendar__tile.calendar-completed {
+  background: #3787f4 !important;
+  color: #fff !important;
+  border-radius: 8px;
+}

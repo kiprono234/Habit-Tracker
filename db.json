@@ -1,0 +1,22 @@
+{
+    "habits": [
+      {
+        "id": 1,
+        "name": "Drink Water",
+        "completion": {
+          "2025-09-28": true,
+          "2025-09-29": false,
+          "2025-09-30": true
+        }
+      },
+      {
+        "id": 2,
+        "name": "Exercise",
+        "completion": {
+          "2025-09-28": false,
+          "2025-09-29": true,
+          "2025-09-30": false
+        }
+      }
+    ]
+  }

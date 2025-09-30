@@ -1,0 +1,68 @@
+.habits-section {
+    margin-top: 2.5rem;
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1.4rem;
+    }
+    .habits-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      .habit-item {
+        display: flex;
+        align-items: center;
+        background: #fff;
+        border-radius: 10px;
+        border: 2px solid #ededed;
+        padding: 0.8rem 1.5rem;
+        font-size: 1.3rem;
+        font-weight: 500;
+        color: #222;
+        cursor: pointer;
+        transition: border 0.2s;
+        user-select: none;
+        position: relative;
+  
+        input[type="checkbox"] {
+          opacity: 0;
+          width: 0;
+          height: 0;
+          position: absolute;
+        }
+  
+        .custom-checkbox {
+          width: 28px;
+          height: 28px;
+          border-radius: 7px;
+          border: 2px solid #c7d3e3;
+          background: #f6f9fc;
+          margin-right: 1.2rem;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: border 0.2s, background 0.2s;
+          box-sizing: border-box;
+  
+          &::after {
+            content: '';
+            display: block;
+            width: 16px;
+            height: 16px;
+            border-radius: 4px;
+            background: #3787f4;
+            opacity: 0;
+            transition: opacity 0.2s;
+          }
+        }
+  
+        &.checked .custom-checkbox {
+          border: 2px solid #3787f4;
+          background: #eaf2fe;
+          &::after {
+            opacity: 1;
+          }
+        }
+      }
+    }
+  }
